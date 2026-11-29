@@ -1,0 +1,34 @@
+! Title: dotfilters: paywall-outside-brazil
+! Description: Paywall rules for sites outside the Brazilian market
+! Source: Esl1h/Brave-Filters-and-Scriptlets at commit 8b06792
+! License: CC0 1.0
+
+! === nytimes.com ===
+||nytimes.com/js/mtr.js
+
+! === washingtonpost.com ===
+||washingtonpost.com/wp-stat/pwapi/*
+
+! === eltiempo.com ===
+||eltiempo.com/js/desktopArticle.js*
+
+! === co.il ===
+||haaretz.co.il/*/inter.js
+
+! === themarker.com ===
+||themarker.com/*/inter.js
+
+! === arcpublishing.com ===
+||prisa-el-pais-prod.cdn.arcpublishing.com/arc/subs/p.js
+
+! === foreignpolicy.com ===
+foreignpolicy.com###paywall_bg
+foreignpolicy.com##body:style(overflow: visible !important;)
+
+! === wired.com ===
+wired.com##.paywall-container-component
+
+! === forbes.com ===
+forbes.com##.zephr-backdrop
+forbes.com##.zephr-generic-modal
+forbes.com##html:style(overflow: auto !important;)

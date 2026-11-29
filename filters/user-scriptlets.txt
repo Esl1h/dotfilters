@@ -1,0 +1,49 @@
+! Title: dotfilters: user-scriptlets
+! Description: References to the local user-*.js scriptlets (see ../scriptlets)
+! Source: Esl1h/Brave-Filters-and-Scriptlets at commit 8b06792
+! License: CC0 1.0
+
+! === economist.com ===
+economist.com##+js(user-antipaywall.js)
+
+! === nytimes.com ===
+nytimes.com##+js(user-antipaywall.js)
+
+! === bloomberg.com ===
+bloomberg.com##+js(user-antipaywall.js)
+
+! === dgabc.com.br ===
+dgabc.com.br##+js(user-antipaywall.js)
+
+! === newsweek.pl ===
+newsweek.pl##+js(user-antipaywall.js)
+
+! === forbes.pl ===
+forbes.pl##+js(user-antipaywall.js)
+
+! === observador.pt ===
+observador.pt##+js(user-antipaywall.js)
+
+! === technologyreview.com ===
+technologyreview.com##+js(user-antipaywall.js)
+
+! === wikipedia.org ===
+wikipedia.org##+js(user-redirect-wikipedia.js)
+
+! === instagram.com ===
+instagram.com##+js(user-redirect-instagram.js)
+
+! === imdb.com ===
+imdb.com##+js(user-redirect-imdb.js)
+
+! === quora.com ===
+quora.com##+js(user-redirect-quora.js)
+
+! === youtube.com ===
+youtube.com##+js(user-redirect-youtube.js)
+
+! === reddit.com ===
+reddit.com##+js(user-redirect-reddit.js)
+
+! === tiktok.com ===
+tiktok.com##+js(user-redirect-tiktok.js)

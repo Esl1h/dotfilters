@@ -1,0 +1,110 @@
+! Title: dotfilters: personal
+! Description: Personal tweaks: restyle, hidden navigation, footers, sidebars and comments
+! Source: Esl1h/Brave-Filters-and-Scriptlets at commit 8b06792
+! License: CC0 1.0
+
+! === wikiwand.com ===
+www.wikiwand.com##[class^="navbar_actions__"]
+www.wikiwand.com##.wrapper_wrapper__jj00U.wrapper_footer__XQqx4, .wrapper_wrapper__jj00U.wrapper_footer__XQqx4 > .wrapper_container__51TyV
+www.wikiwand.com##.footer_wrapper__eMIDC
+www.wikiwand.com##html:style(font-size: 18px !important;)
+www.wikiwand.com##body:style(font-size: 0.95rem !important;)
+www.wikiwand.com##h1, h2, h3, h4, h5, h6:style(font-size: 1.2rem !important;)
+www.wikiwand.com##p, li, td, th:style(font-size: 0.9rem !important;)
+www.wikiwand.com##.footer_content__dXp0w
+
+! === wikipedia.org ===
+wikipedia.org##.mw-page-header, .mw-footer, .mw-indicators, #siteSub, #jump-to-nav, .vector-page-toolbar-container, .vector-toc-pinned-container, .mw-portlet #p-tb, .vector-sitenotice-container, .mw-sidebar
+pt.wikipedia.org##.mw-content-ltr.mw-parser-output > table.hp-kop:nth-of-type(1) > tbody > tr:nth-of-type(1) > td
+pt.wikipedia.org##.mw-content-ltr.mw-parser-output > table.hp-kop:nth-of-type(1) > tbody > tr:nth-of-type(2) > td
+pt.wikipedia.org###p-vector-user-menu-overflow > .vector-menu-content > .vector-menu-content-list
+pt.wikipedia.org###vector-user-links-dropdown-checkbox
+pt.wikipedia.org###vector-user-links-dropdown-label
+pt.wikipedia.org###vector-appearance-dropdown-checkbox
+pt.wikipedia.org###p-lang-btn-checkbox
+pt.wikipedia.org###p-lang-btn-label
+en.wikipedia.org###p-vector-user-menu-overflow > .vector-menu-content > .vector-menu-content-list
+en.wikipedia.org###vector-appearance-dropdown-checkbox
+en.wikipedia.org###vector-appearance-dropdown-label
+en.wikipedia.org###p-lang-btn-checkbox
+en.wikipedia.org###p-lang-btn-label
+wikipedia.org##html:style(font-family: "Inter", "Segoe UI", "Helvetica Neue", sans-serif !important; font-size: 14px !important;)
+wikipedia.org##body:style(max-width: 1900px !important; margin: auto !important; padding: 10px !important; line-height: 1.6 !important; background-color: #f9f9f9 !important;)
+wikipedia.org##.mw-body:style(background: #ffffff !important; border-radius: 4px !important; box-shadow: 0 0 16px rgba(0,0,0,0.05) !important; padding: 20px !important;)
+wikipedia.org##h1, h2, h3, h4, h5, h6:style(font-weight: 900 !important; margin-top: 1.5em !important; margin-bottom: 0.5em !important; font-size: 1.3rem !important;)
+wikipedia.org##p, li:style(font-size: 0.95rem !important; margin-bottom: 0.75em !important;)
+wikipedia.org##.mw-parser-output ul, .mw-parser-output ol:style(padding-left: 1.2em !important;)
+wikipedia.org##table:style(border-collapse: collapse !important; width: 100% !important;)
+wikipedia.org##th, td:style(border: 1px solid #ddd !important; padding: 4px !important; font-size: 0.9rem !important;)
+wikipedia.org##img:style(border-radius: 8px !important; max-width: 100% !important;)
+wikipedia.org##a:style(color: #1a73e8 !important; text-decoration: none !important;)
+wikipedia.org##a:hover:style(text-decoration: underline !important;)
+wikipedia.org##.box-More_citations_needed.plainlinks.metadata.ambox.ambox-content.ambox-Refimprove:style(margin-left: 0 !important; margin-right: 0 !important; max-width: 80% !important; border-radius: 2px !important; padding: 2px !important; background-color: #fff8dc !important; border: 1px solid #ffe599 !important; box-shadow: none !important; font-size: 0.9rem !important;)
+wikipedia.org##.mw-footer-container
+
+! === uol.com.br ===
+motor1.uol.com.br,insideevs.uol.com.br##.m1-newsfeed_sidebar-wrapper, .m1-newsfeed_sidebar
+motor1.uol.com.br,insideevs.uol.com.br##.m1-top-comments__body
+motor1.uol.com.br##.m1-basic-wrapper.m1-basic-wrapper-grad:nth-of-type(3) > .m1-newsfeed.m1-basic-wrapper-grid
+motor1.uol.com.br##.item.sidebar.flex.flex-col.gap-spacing-md-lg
+motor1.uol.com.br###post_sidebar
+www.uol.com.br##section.orderSections__section.section:nth-of-type(7), section.orderSections__section.section:nth-of-type(8), section.orderSections__section.section:nth-of-type(9), section.orderSections__section.section:nth-of-type(10), section.orderSections__section.section:nth-of-type(11), section.orderSections__section.section:nth-of-type(15), section.orderSections__section.section:nth-of-type(16), section.orderSections__section.section:nth-of-type(17), section.orderSections__section.section:nth-of-type(18)
+www.uol.com.br##section.orderSections__section.section:nth-of-type(5) > .container > div.row:nth-of-type(1) > div.col-24:nth-of-type(2)
+www.uol.com.br##.cardTeams__headerCard.edgeToEdge--xs.cardTeams__animated.headerCard
+www.uol.com.br##.blackBar
+www.uol.com.br##.footer
+www.uol.com.br##[class*="cardVideo__containerPlayer"], .cardVideo__header.cardVideo__live__header
+www.folha.uol.com.br##.col.col--md-2-5.col--lg-1-3.col-offset--lg-3-14
+www.folha.uol.com.br##.col.col--md-1-5
+
+! === abril.com.br ===
+quatrorodas.abril.com.br##.f-brands > .container
+quatrorodas.abril.com.br##.block.cinquenta-anos.light
+quatrorodas.abril.com.br##.top-share.noreadme-audima
+quatrorodas.abril.com.br##.accessibility-buttons.noreadme-audima.has-google-btn
+quatrorodas.abril.com.br##.dropdown-resumo
+quatrorodas.abril.com.br###audima-iframe
+
+! === noticiasautomotivas.com.br ===
+www.noticiasautomotivas.com.br##[id^="dsq-app"]
+www.noticiasautomotivas.com.br##.crunchify-social, .rmp-rating-widget
+www.noticiasautomotivas.com.br##.cat-links
+www.noticiasautomotivas.com.br##.na-auto-poll
+www.noticiasautomotivas.com.br##.entry-content > div:nth-of-type(2)
+www.noticiasautomotivas.com.br##.author-box
+www.noticiasautomotivas.com.br##.inside-article > div:nth-of-type(3)
+www.noticiasautomotivas.com.br##.caixa-veja-tambem
+
+! === car.blog.br ===
+www.car.blog.br,www.motorvicio.com##.about-author, .entry-tags, .blog-post-comments.comments-system-blogger
+www.car.blog.br,www.motorvicio.com##[id^="PopularPosts"], [id^="BlogList"]
+www.car.blog.br,www.motorvicio.com##[id^="Label"], [id^="BlogArchive"], [id^="HTML"], [id^="FeaturedPost"]
+www.car.blog.br,www.motorvicio.com##.index-sidebar, #index-sidebar, #item-sidebar
+
+! === gazetadopovo.com.br ===
+www.gazetadopovo.com.br###header
+www.gazetadopovo.com.br##[class^="postAside-module-scss-module__"]
+
+! === tecnoblog.net ===
+tecnoblog.net###comments-body, #sidebar, #footer
+tecnoblog.net##.single-post-relateds.related-tecnocast
+tecnoblog.net##.grid8.single-components.default-layout > section
+tecnoblog.net##.team
+
+! === adrenaline.com.br ===
+www.adrenaline.com.br##.single-text-informative-content
+www.adrenaline.com.br##.wrapper.single-text-main.section-comments
+
+! === tudocelular.com ===
+www.tudocelular.com###bottomnav
+www.tudocelular.com##.big_notices.inline_block.inline_block_news
+
+! === linkedin.com ===
+www.linkedin.com##._38107fe3._289e92b9.ad9b1055._31adabea._78537bca._851063bb.dcd29c5c._2dce6504 > .dfebbce0.e9d2dfe0.cc5a989e.f55385c8.cc52c39b._372ef5f2._573f0970.efc69399.e116166d._2dce6504
+www.linkedin.com##._7e533709.d228a167._106edec8._6eefe3de._3f2d9db7._1bc4a9a0.eaf8f736._6cd76367.c38ce1cc._0281385e._6d4e21bf.e116166d._93797b7c._2dce6504 > .dfebbce0.e9d2dfe0.cc5a989e.f55385c8.cc52c39b._372ef5f2.b06de810._795e33d6.dcd29c5c._2dce6504 > div.dfebbce0.e9d2dfe0.cc5a989e.f55385c8.cc52c39b._372ef5f2.b06de810._2dce6504:nth-of-type(3) > div.dfebbce0.e9d2dfe0.cc5a989e.f55385c8.cc52c39b._372ef5f2.b06de810._2dce6504:nth-of-type(1)
+www.linkedin.com##.fb921db8._0c74bc36.c38ce1cc._0281385e._19a0a3e2._89c5ce88.bbf7948c._98c4b229.eba9bbe3.a8ea6bf6._7b625940._778651db._586c9f71._53281dd1
+www.linkedin.com##.dfebbce0.e9d2dfe0.cc5a989e.f55385c8.cc52c39b._372ef5f2.b06de810._851063bb._6d4e21bf.e1271f9c._2dce6504 > div.dfebbce0.e9d2dfe0.cc5a989e.f55385c8.cc52c39b._372ef5f2.b06de810._2dce6504:nth-of-type(2)
+
+! === bloomberglinea.com.br ===
+www.bloomberglinea.com.br##.ts-share-bar-custom.btw
+www.bloomberglinea.com.br##.col-sm-12.col-md-xl-4
