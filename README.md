@@ -25,7 +25,7 @@ https://cdn.jsdelivr.net/gh/Esl1h/dotfilters@main/filters/user-scriptlets.txt
 
 Scriptlets: assinar a lista não instala o scriptlet, porque scriptlets customizados do Brave são locais ao navegador. Na mesma página, ative o modo desenvolvedor e crie um scriptlet customizado com o mesmo nome e o conteúdo de cada arquivo de `scriptlets/`.
 
-As linhas de sites brasileiros que usam `user-antipaywall.js` continuam em `filtrobr-paywall.txt` até serem migradas para scriptlets padrão; o scriptlet daqui as atende enquanto isso.
+O `user-antipaywall.js` daqui é a cópia do original e ainda tem os ramos dos sites brasileiros, mas esses sites já têm regras com scriptlets padrão em `filtrobr-paywall.txt`, que não dependem dele. As linhas `+js(user-antipaywall.js)` de `filters/user-scriptlets.txt` são dos sites de fora do Brasil e do dgabc.com.br, que fica como regra pessoal.
 
 Instâncias públicas dos frontends alternativos mudam com frequência. Se um redirect parar de funcionar, procure uma instância viva no projeto correspondente.
 
